@@ -218,8 +218,6 @@ const ProductModal = ({ updatedProduct, showModal, handleCloseProductForm }) => 
                                     placeholder="Jonh Doe"
                                     value={title}
                                     onChange={e => setTitle(e.target.value)}
-
-
                                 />
                                 <label for="floatingInput" className="input-label">
                                     <div className="d-flex align-items-center">
@@ -236,8 +234,6 @@ const ProductModal = ({ updatedProduct, showModal, handleCloseProductForm }) => 
                                     placeholder="Jonh Doe"
                                     value={price}
                                     onChange={e => setPrice(e.target.value)}
-
-
                                 />
                                 <label for="floatingInput" className="input-label">
                                     <div className="d-flex align-items-center">
